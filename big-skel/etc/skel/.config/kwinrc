@@ -19,8 +19,7 @@ BorderSize=NoSides
 BorderSizeAuto=false
 ButtonsOnLeft=XIA
 ButtonsOnRight=FSM
-library=org.kde.klassy
-theme=Klassy
+library=org.biglinux.big-decoration
 
 [Wayland]
 InputMethod[$e]=/usr/share/applications/org.kde.plasma.keyboard.desktop
