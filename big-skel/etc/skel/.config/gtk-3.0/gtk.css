@@ -10,7 +10,6 @@
 #whiskermenu-window * {
   border: 0px;
   outline: none;
-  overflow: auto;
   font-weight: normal;
   text-shadow: none;
 }
